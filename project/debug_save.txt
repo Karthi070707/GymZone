@@ -1,0 +1,177 @@
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 3
+Raw JSON: {"Monday":[0]}
+
+User ID: 3
+Raw JSON: {"Monday":[0,1]}
+
+User ID: 3
+Raw JSON: {"Monday":[0,1,2]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[0,1]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[0,1,2]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[0,2]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[2]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1,2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1,2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1,2,0],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1,2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[2],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[0],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[1],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[],"Sunday":[]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,1,2],"Tuesday":[],"Sunday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[0,2],"Tuesday":[],"Sunday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[],"Sunday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[],"Tuesday":[],"Sunday":[0]}
+
+User ID: 1
+Raw JSON: {"Monday":[0],"Tuesday":[],"Sunday":[0]}
+
